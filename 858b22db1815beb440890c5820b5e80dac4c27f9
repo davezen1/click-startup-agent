@@ -1,0 +1,23 @@
+src/click_agent/cli.py
+  625a64d893ee8d38 1-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.12",
+  "base_commit_sha": "858b22db1815beb440890c5820b5e80dac4c27f9",
+  "prompts": {
+    "625a64d893ee8d38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd78497b-2926-4660-b6ef-6ada3a350316",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "David Hodge <david.hodge@lucidtechnics.com>",
+      "messages": [],
+      "total_additions": 254,
+      "total_deletions": 0,
+      "accepted_lines": 254,
+      "overriden_lines": 0
+    }
+  }
+}
