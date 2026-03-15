@@ -1,0 +1,25 @@
+tests/test_tools_foundation.py
+  625a64d893ee8d38 1-116
+src/click_agent/tools/foundation.py
+  625a64d893ee8d38 1-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.12",
+  "base_commit_sha": "db035e39f25045f5e8e29d768d74da4b9d48745f",
+  "prompts": {
+    "625a64d893ee8d38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd78497b-2926-4660-b6ef-6ada3a350316",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "David Hodge <david.hodge@lucidtechnics.com>",
+      "messages": [],
+      "total_additions": 241,
+      "total_deletions": 0,
+      "accepted_lines": 241,
+      "overriden_lines": 0
+    }
+  }
+}
