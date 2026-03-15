@@ -1,0 +1,27 @@
+tests/conftest.py
+  625a64d893ee8d38 1-23
+src/click_agent/db.py
+  625a64d893ee8d38 1-167
+tests/test_db.py
+  625a64d893ee8d38 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.12",
+  "base_commit_sha": "10c58b171152e7d5c754f158247d7829338d835a",
+  "prompts": {
+    "625a64d893ee8d38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd78497b-2926-4660-b6ef-6ada3a350316",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "David Hodge <david.hodge@lucidtechnics.com>",
+      "messages": [],
+      "total_additions": 264,
+      "total_deletions": 0,
+      "accepted_lines": 264,
+      "overriden_lines": 0
+    }
+  }
+}
