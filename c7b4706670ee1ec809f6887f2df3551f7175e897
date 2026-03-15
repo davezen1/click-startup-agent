@@ -1,0 +1,23 @@
+README.md
+  625a64d893ee8d38 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.12",
+  "base_commit_sha": "c7b4706670ee1ec809f6887f2df3551f7175e897",
+  "prompts": {
+    "625a64d893ee8d38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd78497b-2926-4660-b6ef-6ada3a350316",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "David Hodge <david.hodge@lucidtechnics.com>",
+      "messages": [],
+      "total_additions": 122,
+      "total_deletions": 0,
+      "accepted_lines": 122,
+      "overriden_lines": 0
+    }
+  }
+}
