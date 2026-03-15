@@ -1,0 +1,23 @@
+docs/superpowers/specs/2026-03-14-click-agent-design.md
+  625a64d893ee8d38 1-261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.12",
+  "base_commit_sha": "3eab6966ef36a9fc04ecd1b1f59664b0d94bd349",
+  "prompts": {
+    "625a64d893ee8d38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd78497b-2926-4660-b6ef-6ada3a350316",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "David Hodge <david.hodge@lucidtechnics.com>",
+      "messages": [],
+      "total_additions": 261,
+      "total_deletions": 0,
+      "accepted_lines": 261,
+      "overriden_lines": 0
+    }
+  }
+}
