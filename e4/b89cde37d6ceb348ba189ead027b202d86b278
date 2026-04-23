@@ -1,0 +1,23 @@
+skills/click-foundation/README.md
+  0e73fae2808a95d9 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.2",
+  "base_commit_sha": "e4b89cde37d6ceb348ba189ead027b202d86b278",
+  "prompts": {
+    "0e73fae2808a95d9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "90f23c5d-87d7-4d49-871f-a888828a92c7",
+        "model": "<synthetic>"
+      },
+      "human_author": "David Hodge",
+      "messages": [],
+      "total_additions": 43,
+      "total_deletions": 0,
+      "accepted_lines": 43,
+      "overriden_lines": 0
+    }
+  }
+}
