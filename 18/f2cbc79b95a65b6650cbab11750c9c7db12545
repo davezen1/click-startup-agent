@@ -1,0 +1,23 @@
+README.md
+  0e73fae2808a95d9 22-26,29-30,33,35,37-40,42,44,46,49-50,52,54-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.2",
+  "base_commit_sha": "18f2cbc79b95a65b6650cbab11750c9c7db12545",
+  "prompts": {
+    "0e73fae2808a95d9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "90f23c5d-87d7-4d49-871f-a888828a92c7",
+        "model": "<synthetic>"
+      },
+      "human_author": "David Hodge",
+      "messages": [],
+      "total_additions": 21,
+      "total_deletions": 16,
+      "accepted_lines": 21,
+      "overriden_lines": 0
+    }
+  }
+}
