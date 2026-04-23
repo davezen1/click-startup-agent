@@ -1,0 +1,23 @@
+skills/click-foundation/SKILL.md
+  0e73fae2808a95d9 160-161,164-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.2",
+  "base_commit_sha": "d4025687e472e0d144e8204b648e94647e651cbe",
+  "prompts": {
+    "0e73fae2808a95d9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "90f23c5d-87d7-4d49-871f-a888828a92c7",
+        "model": "<synthetic>"
+      },
+      "human_author": "David Hodge",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 92,
+      "accepted_lines": 7,
+      "overriden_lines": 0
+    }
+  }
+}
